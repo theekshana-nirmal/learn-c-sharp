@@ -1,28 +1,15 @@
-﻿// Activity: Temperature Converter Application
+﻿// Activity: Even or Odd checker
 
 // --- Start of actual C# code ---
-Console.WriteLine("===== Temperature Converter =====");
-Console.Write("1 - Celsius to Fahrenheit" +
-    "\n2 - Fahrenheit to Celsius" +
-    "\nChoose an option (1 or 2): ");
+Console.WriteLine("===== Even or Odd Checker =====");
+Console.WriteLine("Enter a number:");
+int input = Convert.ToInt32(Console.ReadLine());
 
-int choice = Convert.ToInt32(Console.ReadLine());
-
-if (choice == 1)
+if (input % 2 == 0)
 {
-    Console.Write("Enter temperature in Celsius: ");
-    double celsius = Convert.ToDouble(Console.ReadLine());
-    double fahrenheit = (celsius * 9 / 5) + 32;
-    Console.WriteLine($"{celsius}°C is {fahrenheit}°F");
-}
-else if (choice == 2)
-{
-    Console.Write("Enter temperature in Fahrenheit: ");
-    double fahrenheit = Convert.ToDouble(Console.ReadLine());
-    double celsius = (fahrenheit - 32) * 5 / 9;
-    Console.WriteLine($"{fahrenheit}°F is {celsius}°C");
+    Console.WriteLine($"{input} is even.");
 }
 else
 {
-    Console.WriteLine("Invalid option selected.");
+    Console.WriteLine($"{input} is odd.");
 }
