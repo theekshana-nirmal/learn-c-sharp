@@ -1,11 +1,28 @@
-﻿// Activity: Sum of two numbers
+﻿// Activity: Temperature Converter Application
 
 // --- Start of actual C# code ---
-Console.WriteLine("Enter first number:");
-int num1 = int.Parse(Console.ReadLine()!);
+Console.WriteLine("===== Temperature Converter =====");
+Console.Write("1 - Celsius to Fahrenheit" +
+    "\n2 - Fahrenheit to Celsius" +
+    "\nChoose an option (1 or 2): ");
 
-Console.WriteLine("Enter second number:");
-int num2 = int.Parse(Console.ReadLine()!);
+int choice = Convert.ToInt32(Console.ReadLine());
 
-int sum = num1 + num2;
-Console.WriteLine($"The sum of {num1} and {num2} is {sum}.");
+if (choice == 1)
+{
+    Console.Write("Enter temperature in Celsius: ");
+    double celsius = Convert.ToDouble(Console.ReadLine());
+    double fahrenheit = (celsius * 9 / 5) + 32;
+    Console.WriteLine($"{celsius}°C is {fahrenheit}°F");
+}
+else if (choice == 2)
+{
+    Console.Write("Enter temperature in Fahrenheit: ");
+    double fahrenheit = Convert.ToDouble(Console.ReadLine());
+    double celsius = (fahrenheit - 32) * 5 / 9;
+    Console.WriteLine($"{fahrenheit}°F is {celsius}°C");
+}
+else
+{
+    Console.WriteLine("Invalid option selected.");
+}
