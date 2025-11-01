@@ -1,4 +1,6 @@
-﻿// Activity: Simple C# Program to Print "Hello, World!"
+﻿// Activity: Greeting the user
 
 // --- Start of actual C# code ---
-Console.WriteLine("Hello, World!");
+Console.WriteLine("Enter your name:");
+string name = Console.ReadLine() ?? "Guest";
+Console.WriteLine($"Hello, {name}!");
